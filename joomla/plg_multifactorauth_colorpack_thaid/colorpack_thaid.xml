@@ -6,7 +6,7 @@
     <copyright>(C) 2026 COLORPACK CREATION CO., LTD.</copyright>
     <license>GNU General Public License version 2 or later</license>
     <authorUrl>https://colorpack.co.th/</authorUrl>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <description>PLG_MULTIFACTORAUTH_COLORPACK_THAID_XML_DESCRIPTION</description>
     <namespace path="src">Colorpack\Plugin\Multifactorauth\ColorpackThaid</namespace>
     <files>
@@ -24,11 +24,10 @@
         <language tag="th-TH">th-TH/plg_multifactorauth_colorpack_thaid.sys.ini</language>
     </languages>
     <config>
-        <fields name="params">
+        <fields name="params" addfieldprefix="Colorpack\Plugin\Multifactorauth\ColorpackThaid\Field">
             <fieldset name="basic">
-                <field name="callback_note" type="note" class="alert alert-info"
-                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_NOTE_CALLBACK_LABEL"
-                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_NOTE_CALLBACK_DESC"/>
+                <field name="callback_url" type="callbackurl"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_NOTE_CALLBACK_LABEL"/>
                 <field name="environment" type="list" default="production"
                        label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_ENV">
                     <option value="production">PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_ENV_PROD</option>

@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.1 — 2026-12-03
+
+**[TH]**
+- หน้าตั้งค่าปลั๊กอินแสดง Callback URL จริงของเว็บ (ใส่โดเมนให้อัตโนมัติ) พร้อมปุ่มคัดลอก
+- เตือนเมื่อ Callback URL ยังไม่เป็น https
+- ใช้ชื่อตามมาตรฐาน Joomla: `plg_multifactorauth_colorpack_thaid` (element `colorpack_thaid`)
+
+**[EN]**
+- Plugin settings now show this site's real callback URL (domain filled in automatically) with a copy button.
+- Warns when the callback URL is not https.
+- Follows Joomla naming: `plg_multifactorauth_colorpack_thaid` (element `colorpack_thaid`).
+
 ## 1.0.0 — 2026-12-03
 
 **[TH]**

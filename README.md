@@ -25,7 +25,7 @@
 3. ต้องการ Joomla 4.2+ , PHP 7.4+ (Joomla 5/6 ใช้ 8.1+) พร้อม `openssl` และ `curl`
 
 ### ติดตั้ง
-1. ระบบ → ติดตั้งส่วนขยาย → อัปโหลด `plg_multifactorauth_colorpack_thaid-1.0.0.zip`
+1. ระบบ → ติดตั้งส่วนขยาย → อัปโหลด `plg_multifactorauth_colorpack_thaid-1.0.1.zip`
 2. ระบบ → ปลั๊กอิน → **ยืนยันตัวตนหลายขั้น - ThaiD (Colorpack)** → ใส่ Client ID / Secret → เลือก **Sandbox** ก่อน → เปิดใช้งาน
 3. ผู้ใช้ไปที่ โปรไฟล์ → การยืนยันตัวตนหลายขั้น → เพิ่ม **ThaiD** → กด "เชื่อมบัญชีกับ ThaiD" → บันทึก
 4. ทดสอบผ่านแล้วค่อยเปลี่ยนเป็น **ใช้งานจริง**
@@ -60,7 +60,7 @@ php core/tests/run.php   # ทดสอบ 19 กรณี กับ ThaiD จ�
 - Joomla 4.2+, PHP 7.4+ with `openssl` and `curl`
 
 ### Install
-1. Upload `plg_multifactorauth_colorpack_thaid-1.0.0.zip` via *System → Install → Extensions*.
+1. Upload `plg_multifactorauth_colorpack_thaid-1.0.1.zip` via *System → Install → Extensions*.
 2. Configure **Multi-factor Authentication - ThaiD (Colorpack)**: Client ID / Secret, start with **Sandbox**, enable.
 3. Users add **ThaiD** under *Profile → Multi-factor Authentication*, press "Connect ThaiD", then Save.
 4. Switch to **Production** after testing.
@@ -82,7 +82,7 @@ docs/ARCHITECTURE.md  research, options, decisions (Thai)
 ---
 
 <div class="cp-footer">
-© 2026 บริษัท คัลเลอร์แพค ครีเอชั่น จำกัด (COLORPACK CREATION CO., LTD.) สงวนลิขสิทธิ์ · <a href="https://colorpack.co.th/">colorpack.co.th</a> · Colorpack ThaiD MFA v1.0.0
+© 2026 บริษัท คัลเลอร์แพค ครีเอชั่น จำกัด (COLORPACK CREATION CO., LTD.) สงวนลิขสิทธิ์ · <a href="https://colorpack.co.th/">colorpack.co.th</a> · Colorpack ThaiD MFA v1.0.1
 </div>
 
 License: GNU GPL v2 or later.

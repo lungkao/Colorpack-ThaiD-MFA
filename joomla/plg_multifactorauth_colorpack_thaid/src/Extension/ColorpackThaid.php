@@ -430,8 +430,13 @@ final class ColorpackThaid extends CMSPlugin implements SubscriberInterface
     private function redirectUri(): string
     {
         $custom = trim((string) $this->params->get('redirect_uri', ''));
-        return $custom !== '' ? $custom
-            : Uri::root() . 'index.php?option=com_users&task=callback.callback&method=' . self::METHOD;
+        return $custom !== '' ? $custom : self::defaultRedirectUri();
+    }
+
+    /** The callback URL for this site (also shown with a copy button in the plugin settings). */
+    public static function defaultRedirectUri(): string
+    {
+        return Uri::root() . 'index.php?option=com_users&task=callback.callback&method=' . self::METHOD;
     }
 
     private function startButton(string $purpose, int $rid, string $labelKey, string $btnClass = 'btn-primary'): string
