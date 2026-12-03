@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.2 — 2026-12-03
+
+**[TH]**
+- หน้าตั้งค่าปลั๊กอินมีกล่องแนะนำวิธีขออนุญาตใช้ ThaiD กับกรมการปกครอง พร้อมลิงก์ digitalid.bora.dopa.go.th/pr
+- README เพิ่มขั้นตอนการยื่นขอ (หนังสือขออนุญาต, สัมภาษณ์สำหรับเอกชน, ลงทะเบียน RP Management)
+
+**[EN]**
+- Plugin settings now include a box explaining how to apply to DOPA for ThaiD access, linking to digitalid.bora.dopa.go.th/pr.
+- README adds the application steps (request letter, interview for private companies, RP Management registration).
+
 ## 1.0.1 — 2026-12-03
 
 **[TH]**
