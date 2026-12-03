@@ -6,13 +6,14 @@
     <copyright>(C) 2026 COLORPACK CREATION CO., LTD.</copyright>
     <license>GNU General Public License version 2 or later</license>
     <authorUrl>https://colorpack.co.th/</authorUrl>
-    <version>1.0.2</version>
+    <version>1.1.0</version>
     <description>PLG_MULTIFACTORAUTH_COLORPACK_THAID_XML_DESCRIPTION</description>
     <namespace path="src">Colorpack\Plugin\Multifactorauth\ColorpackThaid</namespace>
     <files>
         <folder plugin="colorpack_thaid">services</folder>
         <folder>src</folder>
         <folder>lib</folder>
+        <folder>language</folder>
     </files>
     <media destination="plg_multifactorauth_colorpack_thaid" folder="media">
         <folder>images</folder>
@@ -26,6 +27,14 @@
     <config>
         <fields name="params" addfieldprefix="Colorpack\Plugin\Multifactorauth\ColorpackThaid\Field">
             <fieldset name="basic">
+                <field
+                	name="colorpack_lang"
+                	type="colorpacklang"
+                	addfieldprefix="Colorpack\Plugin\Multifactorauth\ColorpackThaid\Field"
+                	extension="plg_multifactorauth_colorpack_thaid"
+                	paths="administrator,plugins/multifactorauth/colorpack_thaid"
+                	hiddenLabel="true"
+                />
                 <field name="apply_note" type="note" class="alert alert-info"
                        label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_NOTE_APPLY_LABEL"
                        description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_NOTE_APPLY_DESC"/>
