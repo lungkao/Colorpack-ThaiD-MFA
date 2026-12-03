@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="multifactorauth" method="upgrade">
+    <name>plg_multifactorauth_colorpack_thaid</name>
+    <author>COLORPACK CREATION CO., LTD.</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>(C) 2026 COLORPACK CREATION CO., LTD.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorUrl>https://colorpack.co.th/</authorUrl>
+    <version>1.0.0</version>
+    <description>PLG_MULTIFACTORAUTH_COLORPACK_THAID_XML_DESCRIPTION</description>
+    <namespace path="src">Colorpack\Plugin\Multifactorauth\ColorpackThaid</namespace>
+    <files>
+        <folder plugin="colorpack_thaid">services</folder>
+        <folder>src</folder>
+        <folder>lib</folder>
+    </files>
+    <media destination="plg_multifactorauth_colorpack_thaid" folder="media">
+        <folder>images</folder>
+    </media>
+    <languages folder="language">
+        <language tag="en-GB">en-GB/plg_multifactorauth_colorpack_thaid.ini</language>
+        <language tag="en-GB">en-GB/plg_multifactorauth_colorpack_thaid.sys.ini</language>
+        <language tag="th-TH">th-TH/plg_multifactorauth_colorpack_thaid.ini</language>
+        <language tag="th-TH">th-TH/plg_multifactorauth_colorpack_thaid.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="callback_note" type="note" class="alert alert-info"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_NOTE_CALLBACK_LABEL"
+                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_NOTE_CALLBACK_DESC"/>
+                <field name="environment" type="list" default="production"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_ENV">
+                    <option value="production">PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_ENV_PROD</option>
+                    <option value="sandbox">PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_ENV_SANDBOX</option>
+                    <option value="custom">PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_ENV_CUSTOM</option>
+                </field>
+                <field name="issuer_custom" type="url" filter="url" showon="environment:custom"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_ISSUER"/>
+                <field name="client_id" type="text" required="true"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_CLIENT_ID"/>
+                <field name="client_secret" type="password" required="true" autocomplete="off"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_CLIENT_SECRET"/>
+                <field name="scope" type="text" default="openid pid"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_SCOPE"
+                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_SCOPE_DESC"/>
+                <field name="min_ial" type="text" default="" filter="string"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_MIN_IAL"
+                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_MIN_IAL_DESC"/>
+                <field name="store_display_name" type="radio" layout="joomla.form.field.radio.switcher" default="0"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_STORE_NAME"
+                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_STORE_NAME_DESC">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+            <fieldset name="advanced">
+                <field name="redirect_uri" type="url" filter="url"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_REDIRECT"
+                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_REDIRECT_DESC"/>
+                <field name="discovery_url" type="url" filter="url"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_DISCOVERY"/>
+                <field name="token_auth_method" type="list" default="client_secret_basic"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_TOKEN_AUTH">
+                    <option value="client_secret_basic">client_secret_basic</option>
+                    <option value="client_secret_post">client_secret_post</option>
+                </field>
+                <field name="use_pkce" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_PKCE">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="use_nonce" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_NONCE">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="revoke_after_use" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_REVOKE">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="binding_claim" type="text" default="pid"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_BINDING_CLAIM"/>
+                <field name="ial_claim" type="text" default="ial"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_IAL_CLAIM"/>
+                <field name="api_key" type="password" autocomplete="off"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_API_KEY"/>
+                <field name="api_key_header" type="text" default=""
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_API_KEY_HEADER"
+                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_API_KEY_HEADER_DESC"/>
+                <field name="pepper" type="password" autocomplete="off"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_PEPPER"
+                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_PEPPER_DESC"/>
+                <field name="http_timeout" type="number" default="15" min="3" max="60"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_TIMEOUT"/>
+                <field name="debug" type="radio" layout="joomla.form.field.radio.switcher" default="0"
+                       label="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_DEBUG"
+                       description="PLG_MULTIFACTORAUTH_COLORPACK_THAID_CFG_DEBUG_DESC">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>
